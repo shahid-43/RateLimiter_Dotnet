@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "7+b4A+gb7l4=",
+  "success": true,
+  "projectFilePath": "/Users/shahi/Desktop/Projects_personal/RatelimiterDotnet/RedisTokenBucketRateLimiter/RedisTokenBucketRateLimiter.csproj",
+  "expectedPackageFiles": [
+    "/Users/shahi/.nuget/packages/pipelines.sockets.unofficial/2.2.8/pipelines.sockets.unofficial.2.2.8.nupkg.sha512",
+    "/Users/shahi/.nuget/packages/stackexchange.redis/2.7.33/stackexchange.redis.2.7.33.nupkg.sha512"
+  ],
+  "logs": []
+}

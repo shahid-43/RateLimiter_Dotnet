@@ -1,0 +1,6 @@
+@RedisTokenBucketRateLimiter_HostAddress = http://localhost:5181
+
+GET {{RedisTokenBucketRateLimiter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
